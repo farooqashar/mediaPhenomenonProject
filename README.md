@@ -17,12 +17,14 @@ Each page has breadcrumb navigation and a button to the next section.
 
 ## Tech stack
 
-- Next.js 10, React 17
-- Material-UI v4 (`@material-ui/core`, `@material-ui/lab`, `@material-ui/icons`)
+- Next.js 16, React 19
+- Material UI (`@mui/material`, `@mui/icons-material`)
 - CSS Modules
 - Hosted on Vercel
 
 ## Run locally
+
+Use Node.js 20.9 or later.
 
 ```bash
 npm install

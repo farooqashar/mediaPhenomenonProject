@@ -1,22 +1,17 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
-import Typography from '@material-ui/core/Typography';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
+import Typography from '@mui/material/Typography';
 import styles from './app.module.css';
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
 
 
 export default function CaseStudy(props) {
-
-  const handleClick = (e) => {
-    e.preventDefault();
-    return;
- }
 
     return (
         <div style={{
@@ -28,16 +23,16 @@ export default function CaseStudy(props) {
 
             <Breadcrumbs aria-label="breadcrumb">
 
-            <Link color="inherit" href="/Main" onClick={handleClick}>
+            <Link href="/Main">
               Main Page
             </Link>
-            <Link color="inherit" href="/Evolution" onClick={handleClick}>
+            <Link href="/Evolution">
             Evolution of Personal Web Pages
             </Link>
-            <Link color="inherit" href="/JobMarket" onClick={handleClick}>
+            <Link href="/JobMarket">
             Job Market
             </Link>
-            <Link color="inherit" href="/CaseStudy" onClick={handleClick}>
+            <Link href="/CaseStudy" aria-current="page">
             Case Study
             </Link>
 
@@ -671,7 +666,7 @@ export default function CaseStudy(props) {
 
 
 
-                  <Typography style = {{color : "blue"}}variant="h5" component="h7" gutterBottom>
+                  <Typography style = {{color : "blue"}}variant="h5" component="h3" gutterBottom>
                       <center>Personal Websites</center>        
                   </Typography>
 <br></br>
@@ -696,9 +691,7 @@ Check out the Bibliography to look at various sources mentioned throughout this 
 </div>
 
 <br></br>
-            <Link href={{ pathname: '/Bibliography'}}>
-                    <Button variant="contained" color="primary">Biblography</Button>
-            </Link>
+            <Button component={Link} href="/Bibliography" variant="contained" color="primary">Biblography</Button>
 </center>
         </div>
       )

@@ -1,21 +1,16 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
-import Typography from '@material-ui/core/Typography';
+import Button from '@mui/material/Button';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
+import Typography from '@mui/material/Typography';
 import styles from './app.module.css';
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
 
 export default function JobMarket(props) {
-
-    const handleClick = (e) => {
-        e.preventDefault();
-        return;
-     }
 
     return (
         <div style={{
@@ -27,13 +22,13 @@ export default function JobMarket(props) {
 
             <Breadcrumbs aria-label="breadcrumb">
 
-            <Link color="inherit" href="/Main" onClick={handleClick}>
+            <Link href="/Main">
               Main Page
             </Link>
-            <Link color="inherit" href="/Evolution" onClick={handleClick}>
+            <Link href="/Evolution">
             Evolution of Personal Web Pages
             </Link>
-            <Link color="inherit" href="/JobMarket" onClick={handleClick}>
+            <Link href="/JobMarket" aria-current="page">
             Job Market
             </Link>
 
@@ -67,7 +62,7 @@ As Erin Greenawald mentions in her blog “How My Personal Website Helped Me Lan
 
 <br></br>
 <br></br>
-
+</p>
 
 <p style={{
         color: 'grey',
@@ -95,7 +90,6 @@ As Erin Greenawald mentions in her blog “How My Personal Website Helped Me Lan
       }}>
 “I Was Easily Found”
 </p>
-</p>
                     </center>
 
                       </center>        
@@ -113,9 +107,7 @@ The importance of personal websites for this unpredictable job market can be see
 </div>
 
 <br></br>
-            <Link href={{ pathname: '/CaseStudy'}}>
-                    <Button variant="contained" color="primary">Case Study</Button>
-            </Link>
+            <Button component={Link} href="/CaseStudy" variant="contained" color="primary">Case Study</Button>
 </center>
 
         </div>
