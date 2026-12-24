@@ -1,24 +1,17 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Typography from '@material-ui/core/Typography';
-import axios from "axios";
-import Evolution from './Evolution';
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
+import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
+import Card from '@mui/material/Card';
+import CardActions from '@mui/material/CardActions';
+import CardActionArea from '@mui/material/CardActionArea';
+import CardContent from '@mui/material/CardContent';
 import styles from './app.module.css';
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
 
 
 export default function Main() {
-
-  const handleClick = (e) => {
-    e.preventDefault();
-    return;
- }
 
   return (
 
@@ -65,9 +58,7 @@ We first look at the evolution of personal websites from the 1990s onwards as th
             </CardContent>
 
       <center>
-            <Link href={{ pathname: '/Evolution'}}>
-                    <Button variant="contained" color="primary">Evolution of Personal Websites</Button>
-            </Link>
+            <Button component={Link} href="/Evolution" variant="contained" color="primary">Evolution of Personal Websites</Button>
           <p></p>
     <p></p>
      </center>
